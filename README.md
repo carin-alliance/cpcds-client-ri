@@ -34,8 +34,8 @@ Patient2 / password
 
 Make sure you have the following dependencies installed
 
-- **[Ruby](https://www.ruby-lang.org/en/)**
-- **[Rails](https://guides.rubyonrails.org/getting_started.html#creating-a-new-rails-project-installing-rails)**
+- **[Ruby](https://www.ruby-lang.org/en/) 3.4.10**
+- **[Rails](https://guides.rubyonrails.org/getting_started.html#creating-a-new-rails-project-installing-rails) 8.1.0** (installed through Bundler)
 - **[Memcached](https://github.com/memcached/memcached/wiki/Install#installation)** (optional)
 
 ### Installation

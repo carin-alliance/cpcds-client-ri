@@ -212,7 +212,7 @@ class ApplicationController < ActionController::Base
     if results.present?
       # Prepare the query string for display on the page
       @search = "<Search String in Returned Bundle is empty>"
-      @search = URI.decode(results.request[:url]) if results.request[:url].present?
+      @search = URI::DEFAULT_PARSER.unescape(results.request[:url]) if results.request[:url].present?
     end
   end
 
