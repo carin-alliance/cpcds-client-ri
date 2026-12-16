@@ -24,8 +24,8 @@ Client Secret: XHNdbHQlOrWXQ8eeXHvZal1EDjI3n2ISlqhtP30Zc89Ad2NuzreoorWQ5P8dPrxtk
 **Test Patients Login** (username / password)
 
 ```txt
-Patient1 / password
-Patient2 / password
+Patient1 / P@ssw0rd
+Patient2 / P@ssw0rd
 ```
 
 ## Running App Locally
